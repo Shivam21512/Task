@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Task</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:wght@400;700&family=Charm&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="phone-area">
+        <div class="nav-left" id="btnPrev">‹</div>
+
+      <div class="phone">
+
+        <div class="swiper" id="phoneSwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide" data-slide-index="0">
+              <div class="slide-bg" style="background-image:url('images/img1.jpg');"></div>
+            </div>
+            <div class="swiper-slide" data-slide-index="1">
+              <div class="slide-bg" style="background-image:url('images/img2.jpg');"></div>
+            </div>
+            <div class="swiper-slide" data-slide-index="2">
+              <div class="slide-bg" style="background-image:url('images/img3.jpg');"></div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+              <div class="nav-right" id="btnNext">›</div>
+
+    </div>
+
+    <div class="controls" id="controls">
+      <div class="top-actions">
+        <button class="btn" id="addTextBtn">+ Add Text</button>
+        <button class="btn" id="duplicateBtn">Duplicate</button>
+        <button class="btn" id="deleteBtn">Delete</button>
+      </div>
+
+
+      <div class="control-grid">
+        <div>
+          <label>Font Family</label>
+          <select id="fontFamily">
+                 <option value="Cinzel, serif">Cinzel</option>
+                 <option value="Lora, serif">Lora</option>
+                 <option value="Charm, cursive">Charm</option>
+                 <option value="Roboto, sans-serif">Roboto</option>
+                 <option value="Montserrat, sans-serif">Montserrat</option>
+                 <option value="Playfair Display, serif">Playfair Display</option>
+                 <option value="Raleway, sans-serif">Raleway</option>
+                 <option value="Open Sans, sans-serif">Open Sans</option>
+                 <option value="Pacifico, cursive">Pacifico</option>
+                 <option value="Merriweather, serif">Merriweather</option>
+                 <option value="Oswald, sans-serif">Oswald</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Font Size (px)</label>
+          <input id="fontSize" type="number" min="8" max="120" value="18" />
+        </div>
+
+        <div>
+          <label>Font Color</label>
+          <input id="fontColor" type="color" value="#222222" />
+        </div>
+
+        <div>
+          <label>Line Height</label>
+          <input id="lineHeight" type="range" min="1" max="2.5" step="0.05" value="1.2" />
+        </div>
+      </div>
+
+      <div>
+        <label>Alignment</label>
+        <div class="align-buttons">
+          <button data-align="left">Left</button>
+          <button data-align="center">Center</button>
+          <button data-align="right">Right</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>

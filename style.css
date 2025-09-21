@@ -1,0 +1,132 @@
+:root {
+  --panel-w: 360px;
+  --bg: #fafafa;
+  --control-bg: #fff;
+  --muted: #666;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 1100px;
+  max-width: 100%;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.phone {
+  width: 280px;
+  aspect-ratio: 9 / 16;
+  border: 10px solid #3b2e29;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #eee;
+  position: relative;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.slide-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.slide-text {
+  position: absolute;
+  min-width: 80px;
+  padding: 6px 8px;
+  cursor: grab;
+  color: #222;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.slide-text.selected {
+  outline: 2px dashed rgba(0, 0, 0, 0.25);
+  border-radius: 4px;
+}
+
+.controls {
+  width: var(--panel-w);
+  background: var(--control-bg);
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.controls h3 {
+  margin-top: 0;
+}
+
+.control-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.btn {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.align-buttons button {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.phone-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative; 
+  gap: 20px; 
+}
+
+.nav-left, .nav-right {
+  width: 40px;
+  height: 40px;
+  background: #ff0404; 
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: background 0.2s;
+}
+
+.nav-left:hover, .nav-right:hover {
+  background: #e60000;
+}
+
